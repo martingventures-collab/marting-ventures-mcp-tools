@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "bulk-domain-availability-checker": {
+      "url": "https://mcp.apify.com/?tools=martingventures/bulk-domain-availability-checker",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}

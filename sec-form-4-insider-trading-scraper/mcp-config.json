@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "sec-form-4-insider-trading-scraper": {
+      "url": "https://mcp.apify.com/?tools=martingventures/sec-form-4-insider-trading-scraper",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}

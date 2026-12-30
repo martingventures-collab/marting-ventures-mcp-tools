@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "bluesky-keyword-brand-monitor": {
+      "url": "https://mcp.apify.com/?tools=martingventures/bluesky-keyword-brand-monitor",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}

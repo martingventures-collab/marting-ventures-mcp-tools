@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "sitemap-new-page-watcher": {
+      "url": "https://mcp.apify.com/?tools=martingventures/sitemap-new-page-watcher",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}

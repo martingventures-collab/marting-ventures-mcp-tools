@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.martingventures-collab/app-store-keyword-rank-tracker",
+  "title": "ASO Keyword Rank Tracker",
+  "description": "Track App Store and Google Play keyword rankings, rank changes, and the top 3 apps.",
+  "version": "0.2.2",
+  "websiteUrl": "https://apify.com/martingventures/app-store-keyword-rank-tracker",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=martingventures/app-store-keyword-rank-tracker",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token for authentication with Apify Hosted MCP (e.g. 'Bearer <apify-api-token>')",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/martingventures-collab/marting-ventures-mcp-tools",
+    "source": "github",
+    "subfolder": "app-store-keyword-rank-tracker"
+  }
+}

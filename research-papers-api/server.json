@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.martingventures-collab/research-papers-api",
+  "title": "Research Papers API (OpenAlex, Crossref, arXiv)",
+  "description": "Search OpenAlex, Crossref, and arXiv together for de-duplicated research paper data.",
+  "version": "0.1.1",
+  "websiteUrl": "https://apify.com/martingventures/research-papers-api",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=martingventures/research-papers-api",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token for authentication with Apify Hosted MCP (e.g. 'Bearer <apify-api-token>')",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/martingventures-collab/marting-ventures-mcp-tools",
+    "source": "github",
+    "subfolder": "research-papers-api"
+  }
+}

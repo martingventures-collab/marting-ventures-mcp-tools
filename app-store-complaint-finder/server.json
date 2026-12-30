@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.martingventures-collab/app-store-complaint-finder",
+  "title": "App Store Complaint Finder: Review Themes with Counts",
+  "description": "Group an iOS app's negative App Store reviews into ranked complaint themes with quotes.",
+  "version": "0.1.2",
+  "websiteUrl": "https://apify.com/martingventures/app-store-complaint-finder",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=martingventures/app-store-complaint-finder",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token for authentication with Apify Hosted MCP (e.g. 'Bearer <apify-api-token>')",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/martingventures-collab/marting-ventures-mcp-tools",
+    "source": "github",
+    "subfolder": "app-store-complaint-finder"
+  }
+}

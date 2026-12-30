@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "research-papers-api": {
+      "url": "https://mcp.apify.com/?tools=martingventures/research-papers-api",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}

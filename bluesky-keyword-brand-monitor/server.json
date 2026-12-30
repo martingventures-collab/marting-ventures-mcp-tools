@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.martingventures-collab/bluesky-keyword-brand-monitor",
+  "title": "Bluesky Posts Search & Mentions",
+  "description": "Search public Bluesky posts and get only new mentions of your brand or keywords.",
+  "version": "0.2.3",
+  "websiteUrl": "https://apify.com/martingventures/bluesky-keyword-brand-monitor",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=martingventures/bluesky-keyword-brand-monitor",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token for authentication with Apify Hosted MCP (e.g. 'Bearer <apify-api-token>')",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/martingventures-collab/marting-ventures-mcp-tools",
+    "source": "github",
+    "subfolder": "bluesky-keyword-brand-monitor"
+  }
+}

@@ -1,6 +1,7 @@
 {
   "mcpServers": {
     "sitemap-new-page-watcher": {
+      "type": "streamableHttp",
       "url": "https://mcp.apify.com/?tools=martingventures/sitemap-new-page-watcher",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"

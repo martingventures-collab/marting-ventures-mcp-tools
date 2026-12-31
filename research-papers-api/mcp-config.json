@@ -1,6 +1,7 @@
 {
   "mcpServers": {
     "research-papers-api": {
+      "type": "streamableHttp",
       "url": "https://mcp.apify.com/?tools=martingventures/research-papers-api",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"

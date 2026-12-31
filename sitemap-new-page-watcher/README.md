@@ -56,6 +56,32 @@ claude mcp add --transport http sitemap-new-page-watcher 'https://mcp.apify.com/
 A client that supports Apify OAuth can connect to the same URL and prompt you to sign in to Apify.
 3. Ask your assistant to use the tool named martingventures--sitemap-new-page-watcher. Read the results with get-dataset-items.
 
+### Cline
+
+In Cline's MCP settings, add the server with the Streamable HTTP transport:
+
+~~~json
+{
+  "mcpServers": {
+    "sitemap-new-page-watcher": {
+      "type": "streamableHttp",
+      "url": "https://mcp.apify.com/?tools=martingventures/sitemap-new-page-watcher",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+~~~
+
+Or with the Cline CLI:
+
+~~~bash
+cline mcp add sitemap-new-page-watcher 'https://mcp.apify.com/?tools=martingventures/sitemap-new-page-watcher' --transport streamable-http --header "Authorization: Bearer YOUR_APIFY_TOKEN" --yes
+~~~
+
+Setup notes for AI agents are in [llms-install.md](llms-install.md). Logo (400x400): [icons/sitemap-new-page-watcher-400.png](../icons/sitemap-new-page-watcher-400.png).
+
 ## Data coverage
 The first run saves a baseline and returns no URLs unless the full export is turned on. The tool reads robots.txt and sitemap files, not the pages themselves. A page is reported as changed only when its sitemap lastmod date changes. Recurring checks can be scheduled in your Apify account.
 

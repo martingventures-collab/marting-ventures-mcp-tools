@@ -1,6 +1,7 @@
 {
   "mcpServers": {
     "app-store-keyword-rank-tracker": {
+      "type": "streamableHttp",
       "url": "https://mcp.apify.com/?tools=martingventures/app-store-keyword-rank-tracker",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"

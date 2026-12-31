@@ -1,6 +1,7 @@
 {
   "mcpServers": {
     "app-store-complaint-finder": {
+      "type": "streamableHttp",
       "url": "https://mcp.apify.com/?tools=martingventures/app-store-complaint-finder",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"

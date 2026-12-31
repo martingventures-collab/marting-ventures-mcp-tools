@@ -55,6 +55,32 @@ claude mcp add --transport http app-store-complaint-finder 'https://mcp.apify.co
 A client that supports Apify OAuth can connect to the same URL and prompt you to sign in to Apify.
 3. Ask your assistant to use the tool named martingventures--app-store-complaint-finder. Read the results with get-dataset-items.
 
+### Cline
+
+In Cline's MCP settings, add the server with the Streamable HTTP transport:
+
+~~~json
+{
+  "mcpServers": {
+    "app-store-complaint-finder": {
+      "type": "streamableHttp",
+      "url": "https://mcp.apify.com/?tools=martingventures/app-store-complaint-finder",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+~~~
+
+Or with the Cline CLI:
+
+~~~bash
+cline mcp add app-store-complaint-finder 'https://mcp.apify.com/?tools=martingventures/app-store-complaint-finder' --transport streamable-http --header "Authorization: Bearer YOUR_APIFY_TOKEN" --yes
+~~~
+
+Setup notes for AI agents are in [llms-install.md](llms-install.md). Logo (400x400): [icons/app-store-complaint-finder-400.png](../icons/app-store-complaint-finder-400.png).
+
 ## Data coverage
 Apple's public feed contains the 500 most recent written reviews per app and storefront. Themes are assigned with a fixed keyword taxonomy, and a review can count toward several themes. Reviewer names and profile links are not returned. Not affiliated with or endorsed by Apple Inc.
 

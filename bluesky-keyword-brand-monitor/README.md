@@ -56,6 +56,32 @@ claude mcp add --transport http bluesky-keyword-brand-monitor 'https://mcp.apify
 A client that supports Apify OAuth can connect to the same URL and prompt you to sign in to Apify.
 3. Ask your assistant to use the tool named martingventures--bluesky-keyword-brand-monitor. Read the results with get-dataset-items.
 
+### Cline
+
+In Cline's MCP settings, add the server with the Streamable HTTP transport:
+
+~~~json
+{
+  "mcpServers": {
+    "bluesky-keyword-brand-monitor": {
+      "type": "streamableHttp",
+      "url": "https://mcp.apify.com/?tools=martingventures/bluesky-keyword-brand-monitor",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+~~~
+
+Or with the Cline CLI:
+
+~~~bash
+cline mcp add bluesky-keyword-brand-monitor 'https://mcp.apify.com/?tools=martingventures/bluesky-keyword-brand-monitor' --transport streamable-http --header "Authorization: Bearer YOUR_APIFY_TOKEN" --yes
+~~~
+
+Setup notes for AI agents are in [llms-install.md](llms-install.md). Logo (400x400): [icons/bluesky-keyword-brand-monitor-400.png](../icons/bluesky-keyword-brand-monitor-400.png).
+
 ## Data coverage
 The tool searches public posts indexed by Bluesky and uses Bluesky's public AT Protocol search endpoint. A Bluesky login is not normally needed. Each call runs on demand; recurring runs can be scheduled in your Apify account. Not affiliated with or endorsed by Bluesky Social, PBC.
 

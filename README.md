@@ -14,6 +14,8 @@ Seven remote MCP servers published by Marting Ventures. Each one is hosted by Ap
 
 Every server uses Streamable HTTP and needs your own Apify API token, sent as the header Authorization: Bearer YOUR_APIFY_TOKEN. Create a token at https://console.apify.com/settings/integrations. A client that supports Apify OAuth can connect and prompt you to sign in to Apify instead.
 
+Cline: add each server with `"type": "streamableHttp"` (see each tool's README). Agent setup notes are in [llms-install.md](llms-install.md).
+
 Publisher: Marting Ventures. Apify profile: https://apify.com/martingventures
 
 ## License

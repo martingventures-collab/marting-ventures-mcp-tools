@@ -56,6 +56,32 @@ claude mcp add --transport http sec-form-4-insider-trading-scraper 'https://mcp.
 A client that supports Apify OAuth can connect to the same URL and prompt you to sign in to Apify.
 3. Ask your assistant to use the tool named martingventures--sec-form-4-insider-trading-scraper. Read the results with get-dataset-items.
 
+### Cline
+
+In Cline's MCP settings, add the server with the Streamable HTTP transport:
+
+~~~json
+{
+  "mcpServers": {
+    "sec-form-4-insider-trading-scraper": {
+      "type": "streamableHttp",
+      "url": "https://mcp.apify.com/?tools=martingventures/sec-form-4-insider-trading-scraper",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+~~~
+
+Or with the Cline CLI:
+
+~~~bash
+cline mcp add sec-form-4-insider-trading-scraper 'https://mcp.apify.com/?tools=martingventures/sec-form-4-insider-trading-scraper' --transport streamable-http --header "Authorization: Bearer YOUR_APIFY_TOKEN" --yes
+~~~
+
+Setup notes for AI agents are in [llms-install.md](llms-install.md). Logo (400x400): [icons/sec-form-4-insider-trading-scraper-400.png](../icons/sec-form-4-insider-trading-scraper-400.png).
+
 ## Data coverage
 By default, the tool returns open-market purchases and sales. The whole-market scan reads the SEC daily index, which covers filings up to the end of the previous business day. Not affiliated with or endorsed by the SEC. Results are not investment advice.
 

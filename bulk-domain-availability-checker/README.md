@@ -55,6 +55,32 @@ claude mcp add --transport http bulk-domain-availability-checker 'https://mcp.ap
 A client that supports Apify OAuth can connect to the same URL and prompt you to sign in to Apify.
 3. Ask your assistant to use the tool named martingventures--bulk-domain-availability-checker. Read the results with get-dataset-items.
 
+### Cline
+
+In Cline's MCP settings, add the server with the Streamable HTTP transport:
+
+~~~json
+{
+  "mcpServers": {
+    "bulk-domain-availability-checker": {
+      "type": "streamableHttp",
+      "url": "https://mcp.apify.com/?tools=martingventures/bulk-domain-availability-checker",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+~~~
+
+Or with the Cline CLI:
+
+~~~bash
+cline mcp add bulk-domain-availability-checker 'https://mcp.apify.com/?tools=martingventures/bulk-domain-availability-checker' --transport streamable-http --header "Authorization: Bearer YOUR_APIFY_TOKEN" --yes
+~~~
+
+Setup notes for AI agents are in [llms-install.md](llms-install.md). Logo (400x400): [icons/bulk-domain-availability-checker-400.png](../icons/bulk-domain-availability-checker-400.png).
+
 ## Data coverage
 Available means the registry has no record of the domain. Premium, reserved, or blocked names may still be unavailable or expensive at a registrar, so confirm before buying. Some top-level domains have no public RDAP service and are returned as unsupported. Not affiliated with IANA, ICANN, or any registry.
 

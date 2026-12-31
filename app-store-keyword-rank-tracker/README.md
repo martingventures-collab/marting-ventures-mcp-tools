@@ -56,6 +56,32 @@ claude mcp add --transport http app-store-keyword-rank-tracker 'https://mcp.apif
 A client that supports Apify OAuth can connect to the same URL and prompt you to sign in to Apify.
 3. Ask your assistant to use the tool named martingventures--app-store-keyword-rank-tracker. Read the results with get-dataset-items.
 
+### Cline
+
+In Cline's MCP settings, add the server with the Streamable HTTP transport:
+
+~~~json
+{
+  "mcpServers": {
+    "app-store-keyword-rank-tracker": {
+      "type": "streamableHttp",
+      "url": "https://mcp.apify.com/?tools=martingventures/app-store-keyword-rank-tracker",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+~~~
+
+Or with the Cline CLI:
+
+~~~bash
+cline mcp add app-store-keyword-rank-tracker 'https://mcp.apify.com/?tools=martingventures/app-store-keyword-rank-tracker' --transport streamable-http --header "Authorization: Bearer YOUR_APIFY_TOKEN" --yes
+~~~
+
+Setup notes for AI agents are in [llms-install.md](llms-install.md). Logo (400x400): [icons/app-store-keyword-rank-tracker-400.png](../icons/app-store-keyword-rank-tracker-400.png).
+
 ## Data coverage
 App Store checks scan up to 200 results. Google Play checks use the public search page, which usually shows about 20 to 50 results. Results are public and not personalized, so they can differ from what appears on a phone. Not affiliated with or endorsed by Apple Inc. or Google LLC.
 

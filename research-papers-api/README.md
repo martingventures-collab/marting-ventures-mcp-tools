@@ -56,6 +56,32 @@ claude mcp add --transport http research-papers-api 'https://mcp.apify.com/?tool
 A client that supports Apify OAuth can connect to the same URL and prompt you to sign in to Apify.
 3. Ask your assistant to use the tool named martingventures--research-papers-api. Read the results with get-dataset-items.
 
+### Cline
+
+In Cline's MCP settings, add the server with the Streamable HTTP transport:
+
+~~~json
+{
+  "mcpServers": {
+    "research-papers-api": {
+      "type": "streamableHttp",
+      "url": "https://mcp.apify.com/?tools=martingventures/research-papers-api",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+~~~
+
+Or with the Cline CLI:
+
+~~~bash
+cline mcp add research-papers-api 'https://mcp.apify.com/?tools=martingventures/research-papers-api' --transport streamable-http --header "Authorization: Bearer YOUR_APIFY_TOKEN" --yes
+~~~
+
+Setup notes for AI agents are in [llms-install.md](llms-install.md). Logo (400x400): [icons/research-papers-api-400.png](../icons/research-papers-api-400.png).
+
 ## Data coverage
 The tool returns metadata, abstracts, and links, not full-text PDFs. Abstracts are included when a source provides them. No data-source key is required; an optional personal OpenAlex key can improve OpenAlex coverage when its shared keyless allowance is used up.
 
